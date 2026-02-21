@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Project06 : Box Model</title>
+	<style>
+		/* CSS Reset */
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		.box1 {
+			background-color: pink;
+			width: 100px;
+			padding-top: 10px;
+			padding-left: 20px;
+			padding-bottom: 24px;
+			padding-right: 30px;
+			border-style: solid;
+			border-width: 5px;
+			border-color: red;
+			border-top-style: dashed; 
+			border-top-width: 15px;
+			border-bottom-color: lime;
+			border-right-color: green;
+			border-left-style: none ;
+			border-left: 8px solid violet;
+			border-top: 2px solid red;
+			border-top: 1px solid blue;
+			margin-top: 40px;
+			margin-right: 20px;
+			margin-left: 30px;
+			margin-bottom: 50px;
+		}
+		.box2 {
+			background-color: gold;
+			width: 100px;
+			padding: 20px 30px 40px 50px;
+			border-style: solid dashed dotted double ;
+			border-color: red lime blue violet;
+			/* margin-left: auto;
+			margin-right: auto; */
+			margin: 0 auto;
+			margin-bottom: 50px;
+		}
+		.box3 {
+			box-sizing: border-box;
+			background-color: aqua;
+			width: 200px;
+		  border-block-style: solid;
+			padding-block: 20px;
+			border-inline-style: dotted;
+			padding-inline: 30px; 
+			margin-top: 80px;
+			/* margin: auto; */
+			margin-left: auto;
+			margin-right: auto;
+			/* margin-inline: auto; */
+		}
+	</style>
+</head>
+<body>
+	<h1>Box Model</h1>
+	<hr>
+	<div class="box1">Box1</div>
+	<div class="box2">Box2</div>
+	<div class="box3">Box3</div>
+</body>
+</html>

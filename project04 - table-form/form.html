@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>HTML Form</title>
+	<style>
+		.input-area {
+			margin-top: 12px;
+		}
+
+		label {
+			display: block;
+		}
+
+		form {
+			/* background-color: aquamarine; */
+			padding: 16px 24px;
+			width: 60%;
+			border-radius: 12px;
+			border: 1px solid silver;
+		}
+
+		input,
+		select {
+			width: 100%;
+			font-size: 20px;
+			padding: 4px;
+			/* line-height: 1.4; */
+		}
+
+		.inline {
+			display: inline;
+			width: auto;
+		}
+	</style>
+</head>
+
+<body>
+	<h1>HTML Form</h1>
+	<div>
+		<a href="./index.html">Home</a> |
+		<a href="#">Form</a>
+	</div>
+	<hr>
+	<form>
+		<div class="input-area">
+			<label for="username">User name :</label>
+			<input type="text" id="username">
+		</div>
+		<div class="input-area">
+			<label for="password">Password :</label>
+			<input type="password" id="password">
+		</div>
+		<div class="input-area">
+			<label for="gender">Gender :</label>
+			<select id="gender">
+				<option>Male</option>
+				<option>Female</option>
+				<option>Others</option>
+			</select>
+		</div>
+		<div class="input-area">
+			<label for="note">Notes :</label>
+			<textarea id="note" rows="1" cols="1"></textarea>
+		</div>
+		<div class="input-area">
+			<fieldset>
+				<legend>Gender :</legend>
+				<!-- <p>Gender :</p> -->
+				<div>
+					<input type="radio" id="male" class="inline" name="gender">
+					<label for="male" class="inline">Male</label>
+				</div>
+				<div>
+					<input type="radio" id="female" class="inline" name="gender">
+					<label for="female" class="inline">Female</label>
+				</div>
+				<div>
+					<input type="radio" id="others" class="inline" name="gender">
+					<label for="others" class="inline">Others</label>
+				</div>
+				<div>
+					<label class="inline">
+						<input class="inline" type="radio" name="gender">Not Specify
+					</label>
+				</div>
+			</fieldset>
+		</div>
+		<div class="input-area">
+			<p>Status :</p>
+			<input type="checkbox" id="status" class="inline">
+			<label for="status" class="inline">Completed</label>
+			<!-- boolean : true & false -->
+		</div>
+		<div class="input-area">
+			<label>Start date :
+				<input type="datetime-local">
+			</label>
+		</div>
+		<div class="input-area">
+			<label>Upload slip :
+				<input type="file" name="slip:">
+			</label>
+		</div>
+		<div class="input-area">
+			<button type="button" onclick="alert(888)">Commit</button>
+			<input type="button" value="OK" onclick="alert(999)">
+			<input type="submit" value="Send form">
+			<input type="reset" value="Clear">
+		</div>
+	</form>
+</body>
+
+</html>

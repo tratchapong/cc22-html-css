@@ -1,0 +1,37 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	background-color: aqua;
+	height: 60vh;
+	padding: 0.1px; /* แก้ margin collapse */ 
+}
+
+.bar-text {
+	text-align: center;
+	margin-top: 300px;
+}
+
+.bar-area {
+	background-color: pink;
+}
+
+.bar {
+	width: 300px;
+	height: 12px;
+	background-color: bisque;
+	margin-inline: auto;
+}
+
+.bar-number {
+	/* background-color: violet; */
+	width: 300px;
+	margin-inline: auto;
+	display: flex;
+	justify-content: space-between;
+}
+
+

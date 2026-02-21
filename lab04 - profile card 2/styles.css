@@ -1,0 +1,53 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.card {
+	width: 200px;
+	height: 260px;
+	border : 1px solid #ddd;
+	border-radius: 8px;
+	margin: 100px auto;
+	position : relative;
+}
+
+.card img {
+	width: 100%;
+	border-bottom: 1px solid #ddd;
+}
+
+.card h4 {
+	margin-top: 20px;
+	text-align: center;
+}
+
+.card::before {
+	content: 'x';
+	color: #ccc;
+	position: absolute;
+	left: 4px;
+	font-size: 20px;
+}
+
+.card:hover::before {
+	transform: scale(1.2);
+	/* color: blueviolet; */
+}
+
+.card::after {
+	content: '9';
+	position: absolute;
+	font-size: 24px;
+	width: 1.2em;
+	height: 1.2em;
+	background-color: red;
+	color: white;
+	border-radius: 50%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	top: -8px;
+	right: -8px;
+}

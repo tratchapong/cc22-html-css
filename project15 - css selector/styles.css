@@ -1,0 +1,87 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.container {
+	background-color: lime;
+	padding: 4px;
+}
+
+.item2 {
+	background-color: pink;
+}
+
+#cc22 {
+	background-color: aqua;
+}
+
+h1, #cc22, .item3 {
+	color: red;
+}
+
+h3#cc22 {
+	color: blue;
+}
+
+/* div.item {
+	border: 1px solid;
+} */
+
+/* .container p {
+	background-color: gold;
+} */
+
+.container > p {
+	background-color: gold;
+}
+
+.item2 ~ h3#cc22 {
+	background-color: red;
+}
+
+.item1 ~ .item4 {
+	color : darkorchid;
+	font-size: 24px;
+}
+
+p:first-child {
+	font-size: 24px;
+}
+
+h1:hover {
+	color: blue;
+}
+h1:active {
+	color: lime;
+}
+
+input:focus, textarea:focus {
+	background-color: aquamarine;
+}
+
+input:checked {
+	transform: scale(1.5);
+}
+
+.container *:nth-child(2) {
+	background-color: deeppink;
+}
+
+.container > p::after {
+	content: '*****';
+	background-color: yellowgreen;
+	color: red;
+	/* position: absolute;
+	left: 120px;
+	top: -10px; */
+}
+
+h1::first-letter {
+	font-size: 60px;
+}
+
+input[type*='ex'] {
+	background-color: antiquewhite;
+}

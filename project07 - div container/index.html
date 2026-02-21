@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Project07 : Div as Container</title>
+	<style>
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		.item1 {
+			/* background-color: antiquewhite; */
+			height: 60px;
+			font-size: 48px;
+			text-align: center;
+		}
+
+		.item2 {
+			/* background-color: aqua; */
+			margin-top: 300px;
+			font-size: 40px;
+			text-align: center;
+		}
+
+		.item3 {
+			/* background-color: aquamarine; */
+			margin-top: 12px;
+			font-size: 40px;
+			text-align: center;
+		}
+
+		.item4 {
+			/* background-color: pink; */
+			margin-top: 12px;
+			text-align: center;
+		}
+
+		.item5 {
+			/* background-color: violet; */
+			margin-top: 32px;
+			text-align: center;
+		}
+
+		.item6 {
+			/* background-color: lime; */
+			width: 60%;
+			margin-inline: auto;
+			margin-top: 12px;
+		}
+
+		.item6 input {
+			padding: 8px;
+			width: 240px;
+		}
+
+		.item6 button {
+			width: 100px;
+			padding: 8px;
+			margin-left: 44px;
+		}
+
+		.container {
+			background-color: antiquewhite;
+			height: 800px;
+			background-image:
+				linear-gradient(to bottom,
+					rgba(0, 0, 0, 0.8) 0%,
+					rgba(0, 0, 0, 0) 60%,
+					rgba(0, 0, 0, 0.8) 100%),
+				url('./netflix-bg.jpg');
+			color: white;
+		}
+	</style>
+</head>
+
+<body>
+	<h1>Div Container</h1>
+	<hr>
+	<div class="container">
+		<!-- .item${Item$}*4 -->
+		<div class="item1">NetFlix</div>
+		<div class="item2">Unlimited movies, TV</div>
+		<div class="item3">Shows and more</div>
+		<div class="item4">Starts at THB 99. Cancel anytime</div>
+		<div class="item5">Ready to watch? Enter your email to create your membership</div>
+		<div class="item6">
+			<input type="text" placeholder="Email address">
+			<button>Get Start &gt;</button>
+		</div>
+	</div>
+</body>
+
+</html>

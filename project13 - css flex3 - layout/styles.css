@@ -1,0 +1,66 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* Even columns */
+.container1 {
+	background-color: aqua;
+	height: 300px;
+	display: flex;
+}
+
+.item {
+	border: 1px dashed violet;
+	/* flex-grow: 1; */
+	flex-basis: 100%;
+}
+
+.item1 {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.item2 {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-end;
+}
+/* Sidebar */
+.container2 {
+	background-color: antiquewhite;
+	height: 300px;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.container2 > * {
+	border: 1px dashed ;
+	flex-grow: 1;
+}
+
+.c2-item1 {
+	flex-basis: 30%;
+}
+
+.c2-item2 {
+	flex-basis: 70%;
+	min-width: 400px;
+}
+
+/* Gridish */
+
+.container3 {
+	background-color: chartreuse;
+	height: 300px;
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.container3 > * {
+	border: 1px dashed;
+	flex-basis: 180px;
+	flex-grow: 1;
+}

@@ -1,0 +1,72 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	font-family: "Mali", cursive;
+	font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+	/* background-color: rgb(160,255,68); */
+	/* background-color: rgb(200,200,200); */
+	background-color: #8780e6;
+	background-color: #ffffff;
+	background-color: #b0b0b0;
+	/* color: #ff0000; */
+	background-color: hsl(300,100%,50%);
+	background-color: #abc; /* #aabbcc */
+	background-color: teal;
+	padding: 8px;
+	/* background-image: url('https://picsum.photos/300'); */
+	background-image: url('https://picsum.photos/id/45/800');
+	background-repeat: no-repeat;
+	/* background-position: right top; */
+	background-size: cover;
+	background-position: 50% 50%;
+}
+
+.item1 {
+	width: 100px;
+	height: 100px;
+	background-color: rgb(0, 255, 0, 0.2);
+	background-color: hsl(300, 100%, 50%, 0.4);
+	background-color: #5050ff80;
+}
+
+.item2 {
+	margin: 8px;
+	font-size: 28px;
+	text-decoration-line: underline overline;
+	text-decoration-color: coral;
+	text-decoration-style: solid;
+	text-decoration-thickness: 4px;
+	text-transform: capitalize;
+	text-shadow: 6px 5px 11px rgba(48,81,133,0.86);
+}
+
+.container p {
+	letter-spacing: 2px;
+	word-spacing: 2px;
+	line-height: 1.4;
+	font-weight: 700;
+}
+
+.fa-paint-roller {
+	color: gold;
+	text-shadow: 4px 4px 8px;
+}
+
+.bg-box {
+	width: 400px;
+	height: 300px;
+	background-color: silver;
+	/* background-image: linear-gradient(to bottom, red 20%, green 80%, blue); */
+	background-image: linear-gradient(to bottom, #000c , #0008, #0001 ),
+		url('https://picsum.photos/id/45/600');
+	color: white;
+}
+

@@ -1,0 +1,64 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+/* transform - center on parent */
+.container1 {
+	background-color: antiquewhite;
+	height: 200px;
+	width: 500px;
+	position: relative;
+}
+
+.text1 {
+	background-color: aqua;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	/* transform: translateX(-50%) translateY(-50%); */
+	transform: translate(-50%, -50%);
+}
+
+/* transition */
+.container2 {
+	background-color: aquamarine;
+	height: 100px;
+}
+
+.text2 {
+	cursor: pointer;
+	/* transition-property: all;
+	transition-duration: 1s;
+	transition-timing-function: ease;
+	transition-delay: 0.5s; */
+	transition: 1s all ease 0.5s;
+}
+
+.text2:hover {
+	transform: translateX(100px);
+	color: red;
+}
+
+.container3 {
+	background-color: violet;
+	height: 100px;
+}
+
+@keyframes ani1 {
+	0% { color:brown }
+	50% { color: lime}
+	100% { color: blue; margin-left: 100px;}
+}
+
+.container3:hover .text3 {
+	/* animation-name: ani1;
+	animation-duration: 1s;
+	animation-timing-function: ease-out;
+	animation-iteration-count: infinite;
+	animation-direction: alternate;
+	animation-delay: 0.5s;
+	animation-fill-mode: both; */
+	animation : ani1 1s ease 0.5s infinite alternate both;
+}
+

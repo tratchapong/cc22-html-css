@@ -1,0 +1,92 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	--primary : #173788;
+	--bg : #d8d897;
+}
+
+/* Specificity */
+/* #ctn1 > #b1 {
+	background-color: red;
+}
+
+div#b1 {
+	background-color: antiquewhite;
+}
+
+#b1 {
+	background-color: aqua;
+}
+
+.item1.box1 {
+	background-color: violet;
+}
+
+.item1 {
+	background-color: deeppink !important;
+}
+
+.container div {
+	color: blue;
+}
+
+body > div > div {
+	color: lime;
+}
+div {
+	color: red;
+} */
+
+/* Cascading */
+.container2 {
+	font-size : 20px;
+	cursor: pointer;
+	border-top : 2px dashed red;
+	background-color: var(--bg);
+	color: var(--primary);
+}
+
+.item1 {
+	/* display: none; */
+	/* visibility: hidden; */
+	opacity: 0.5;
+}
+
+.item2 {
+	cursor: initial;
+}
+
+.item3 {
+	border-top : inherit;
+}
+
+/* Image in div */
+.frame {
+	width: 300px;
+	height: 200px;
+	border: 1px dashed red;
+}
+
+.frame img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	/* object-position: right; */
+	object-position: center center
+}
+
+.frame2 {
+	width: 50%;
+	border : 1px dashed lime;
+	aspect-ratio: 16/9;
+}
+
+.frame2 img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
